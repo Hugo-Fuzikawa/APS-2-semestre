@@ -1,0 +1,14 @@
+[
+    {
+        "userType": "admin",
+        "password": "49e7427702f5ee5441156f5f7535344a13d59e83442c88111bbf249ed3345eaf",
+        "email": "admin@gmail.com",
+        "username": "Administrador"
+    },
+    {
+        "username": "Gabriel Nogueira",
+        "password": "db77da21ed5df563f40c6c047433f9eec4dadb6755ad664a6f3d76b50c780f42",
+        "userType": "user",
+        "email": "teste123@gmail.com"
+    }
+]
